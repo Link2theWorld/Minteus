@@ -1,0 +1,6 @@
+# 安装包和源码包只放在 GitHub Releases 里，不进仓库
+*.exe
+*.zip
+*.7z
+SHA256SUMS.txt
+.env*

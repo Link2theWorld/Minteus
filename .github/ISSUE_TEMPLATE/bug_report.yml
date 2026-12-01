@@ -1,0 +1,48 @@
+name: 问题反馈 · Bug report
+description: 程序用不了、报错、虚拟摄像头不出画面
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **不要贴手机号、密码、充值订单号和人脸照片。** 充值没到账、忘记密码请找客服（方式在软件和官网里），不要在这里发。
+        安全漏洞请走 [私密报告](https://github.com/Link2theWorld/Minteus/security/advisories/new)。
+  - type: input
+    id: version
+    attributes:
+      label: Minteus 版本
+      placeholder: 5.3.3
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows 版本
+      description: 按 Win+R 输入 winver 查看
+      placeholder: Windows 11 24H2
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: 哪个模式
+      options:
+        - 专业模式 · 实时换脸
+        - 免费模式 · 卡通头套
+        - 虚拟摄像头 / 录屏
+        - 手机当摄像头
+        - 登录 / 充值
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 发生了什么
+      description: 怎么操作的、看到了什么、本来以为会怎样。在哪个软件里用虚拟摄像头（OBS、腾讯会议……）也写上。
+    validations:
+      required: true
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: 截图或错误提示
+      description: 截图前先遮住手机号和人脸。

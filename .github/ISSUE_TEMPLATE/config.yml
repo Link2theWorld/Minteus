@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 安全漏洞（私密报告）· Security vulnerability
+    url: https://github.com/Link2theWorld/Minteus/security/advisories/new
+    about: 不要公开发 Issue，请私下报告。
+  - name: 官网和客服 · Website and support
+    url: https://bl.mintryu.com/
+    about: 充值、账号、忘记密码请找客服。

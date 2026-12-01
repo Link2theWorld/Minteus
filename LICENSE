@@ -1,0 +1,79 @@
+Minteus（变脸）最终用户许可协议
+Minteus End User Licence Agreement
+
+Copyright (c) 2026 YUSUHAO. All rights reserved.
+版权所有 (c) 2026 YUSUHAO。保留所有权利。
+
+（中文在前，英文在后。两种文本有出入时，以中文为准。）
+
+一、许可范围
+
+1. Minteus（中文名“变脸”，以下称“本软件”）是专有软件，不是开源软件。下载、运行或使用本软件即表示你同意本协议；不同意的，请不要使用。
+2. 在你遵守本协议的前提下，YUSUHAO（以下称“作者”）授予你一项免费、非独占、不可转让、不可再许可的许可：在你自己拥有或控制的设备上运行和使用作者通过官方渠道发布的本软件。
+3. 本软件的账号、积分、充值和使用规则另见软件内的《使用协议》，它和本协议一起适用；两者有出入时，就账号和服务的使用以《使用协议》为准。你不得绕过、破解、禁用或篡改任何登录、授权、计费或“AI 生成”标识。
+
+二、限制
+
+除非本协议或适用法律明确允许，你不得：
+1. 修改、改编、翻译本软件，或以本软件为基础制作衍生作品；
+2. 反编译、反汇编、反向工程本软件，或以其他方式试图获取本软件的源代码、内部结构或算法；
+3. 出售、出租、出借、再分发、再许可本软件，或公开提供本软件的下载，也不得把本软件放进其他产品一起分发；
+4. 删除、遮盖或改动本软件中的版权、商标和许可声明。
+
+三、源代码
+
+本软件的源代码属于作者的保密信息，不随本软件提供，也不对外公开。
+
+四、第三方组件
+
+1. 本软件包含按各自许可提供的第三方组件，清单见 THIRD-PARTY-NOTICES.md。对这些组件，它们的许可赋予你的权利优先于本协议第二条的限制。
+2. 特别地，虚拟摄像头组件 Mint Camera（文件 mint-camera-setup.exe 及其安装的文件）是开源软件 akvirtualcamera 的修改版，按 GNU 通用公共许可证第 3 版或更新版本（GPL-3.0-or-later）提供，不受本协议第二条限制。它的完整对应源代码随每个发行版本一起发布。
+
+五、无担保
+
+本软件按“现状”提供，不附带任何明示或默示的担保，包括但不限于适销性、特定用途适用性和不侵权的担保。在适用法律允许的最大范围内，作者不对因使用或无法使用本软件造成的任何损失负责，包括直播、会议或录制中断造成的损失。
+
+六、终止
+
+你违反本协议任何条款时，本协议授予你的许可自动终止，你应当停止使用并删除本软件的所有副本。第三、五条在终止后继续有效。
+
+七、其他
+
+作者可以更新本协议，新版本随本软件的新版本一起发布。本协议中任何条款无效的，不影响其他条款的效力。联系方式见 https://bl.mintryu.com/ 。
+
+------------------------------------------------------------------------
+
+1. LICENCE
+
+1.1 Minteus (Chinese name 变脸, "the Software") is proprietary software. It is not open-source software. By downloading, running or using the Software you agree to this Agreement. If you do not agree, do not use the Software.
+1.2 Provided you comply with this Agreement, YUSUHAO ("the Author") grants you a free, non-exclusive, non-transferable, non-sublicensable licence to run and use the Software, as released by the Author through official channels, on devices you own or control.
+1.3 Accounts, credits, payments and rules of use are governed by the Terms of Use shown in the Software, which apply together with this Agreement; for the use of accounts and the service, the Terms of Use prevail. You must not bypass, crack, disable or tamper with any sign-in, licensing, billing or "AI-generated" label.
+
+2. RESTRICTIONS
+
+Except as expressly permitted by this Agreement or by applicable law, you must not:
+2.1 modify, adapt or translate the Software or create derivative works based on it;
+2.2 decompile, disassemble or reverse engineer the Software, or otherwise attempt to obtain its source code, internal structure or algorithms;
+2.3 sell, rent, lend, redistribute or sublicense the Software, make it publicly available for download, or distribute it as part of another product;
+2.4 remove, obscure or alter any copyright, trademark or licence notice in the Software.
+
+3. SOURCE CODE
+
+The source code of the Software is confidential information of the Author. It is not provided with the Software and is not published.
+
+4. THIRD-PARTY COMPONENTS
+
+4.1 The Software contains third-party components provided under their own licences, listed in THIRD-PARTY-NOTICES.md. For those components, the rights their licences grant you take precedence over the restrictions in section 2.
+4.2 In particular, the virtual camera component Mint Camera (the file mint-camera-setup.exe and the files it installs) is a modified version of the open-source software akvirtualcamera, provided under the GNU General Public License version 3 or later (GPL-3.0-or-later), and is not subject to section 2. Its complete corresponding source code is published with every release.
+
+5. NO WARRANTY
+
+The Software is provided "as is", without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose and non-infringement. To the maximum extent permitted by applicable law, the Author is not liable for any loss arising from the use of or inability to use the Software, including interrupted streams, meetings or recordings.
+
+6. TERMINATION
+
+If you breach any term of this Agreement, the licence granted to you ends automatically and you must stop using and delete all copies of the Software. Sections 3 and 5 survive termination.
+
+7. GENERAL
+
+The Author may update this Agreement; a new version is released with a new version of the Software. If any provision of this Agreement is invalid, the remaining provisions stay in effect. Contact: see https://bl.mintryu.com/ .
