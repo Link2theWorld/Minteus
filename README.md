@@ -10,26 +10,26 @@ Minteus（中文名“变脸”）是 Windows 10 和 11 上的实时 AI 换脸�
 
 演示人物来自 Pexels 素材，换上的人物形象由 AI 生成。
 
-## 下载 Minteus 5.3.5（Windows）
+## 下载 Minteus 5.3.6（Windows）
 
 | 文件 | 说明 |
 |---|---|
-| [Minteus-5.3.5-win64-portable.exe](https://github.com/Link2theWorld/Minteus/releases/download/v5.3.5/Minteus-5.3.5-win64-portable.exe) | 程序本体，约 78 MB，单个文件，不用安装，双击运行 |
-| [mint-camera-setup.exe](https://github.com/Link2theWorld/Minteus/releases/download/v5.3.5/mint-camera-setup.exe) | 虚拟摄像头组件 Mint Camera，要接进 OBS、会议软件时才需要 |
-| [SHA256SUMS.txt](https://github.com/Link2theWorld/Minteus/releases/download/v5.3.5/SHA256SUMS.txt) | 发布文件的 SHA-256 |
-| [mint-camera-9.1.3-mint.3-source.zip](https://github.com/Link2theWorld/Minteus/releases/download/v5.3.5/mint-camera-9.1.3-mint.3-source.zip) | Mint Camera 的完整源代码（GPL-3.0） |
+| [Minteus-5.3.6-win64-portable.exe](https://github.com/Link2theWorld/Minteus/releases/download/v5.3.6/Minteus-5.3.6-win64-portable.exe) | 程序本体，约 78 MB，单个文件，不用安装，双击运行 |
+| [mint-camera-setup.exe](https://github.com/Link2theWorld/Minteus/releases/download/v5.3.6/mint-camera-setup.exe) | 虚拟摄像头组件 Mint Camera，要接进 OBS、会议软件时才需要 |
+| [SHA256SUMS.txt](https://github.com/Link2theWorld/Minteus/releases/download/v5.3.6/SHA256SUMS.txt) | 发布文件的 SHA-256 |
+| [mint-camera-9.1.3-mint.3-source.zip](https://github.com/Link2theWorld/Minteus/releases/download/v5.3.6/mint-camera-9.1.3-mint.3-source.zip) | Mint Camera 的完整源代码（GPL-3.0） |
 
-国内下载慢可以用夸克网盘：<https://pan.quark.cn/s/95be84f7bdf8>。网盘里的 `变脸-5.3.5.exe` 和这里的 `Minteus-5.3.5-win64-portable.exe` 是同一个文件，SHA-256 一样。
+国内下载慢可以用夸克网盘：<https://pan.quark.cn/s/c628aa4ebeb7>。网盘里的 `变脸-5.3.6.exe` 和这里的 `Minteus-5.3.6-win64-portable.exe` 是同一个文件，SHA-256 一样。
 
 **把 `mint-camera-setup.exe` 和程序放在同一个文件夹里。** 第一次打开虚拟摄像头开关时，程序会在这个文件夹里找它、核对 SHA-256，然后一键安装（Windows 会请求一次管理员权限）。
 
 **程序没有代码签名。** 第一次运行时 Windows SmartScreen 多半会提示“Windows 已保护你的电脑”。先核对文件：在 PowerShell 里进到下载的文件夹，运行
 
 ```powershell
-Get-FileHash .\Minteus-5.3.5-win64-portable.exe -Algorithm SHA256
+Get-FileHash .\Minteus-5.3.6-win64-portable.exe -Algorithm SHA256
 ```
 
-结果应当是 `c6f5928a7c9539d4ef4ab55c102f154d3e64ecea30d9a2af05125896d272010d`。对得上，再点“更多信息”和“仍要运行”。校验值只能证明文件和发布页上的一样，证明不了是谁构建的。
+结果应当是 `eca381721fa8db6b07069b10e2e0db673a97f3e1680472f87f50c693e0c5088c`。对得上，再点“更多信息”和“仍要运行”。校验值只能证明文件和发布页上的一样，证明不了是谁构建的。
 
 系统要求：Windows 10 或 11，64 位。实时换脸要联网；卡通头套模式登录后在本机运行。没有 macOS 和手机版。
 
@@ -62,7 +62,7 @@ Get-FileHash .\Minteus-5.3.5-win64-portable.exe -Algorithm SHA256
 ## 价格
 
 - 卡通头套模式不扣积分。
-- 实时换脸 1 元 = 10 积分，每分钟 10 积分，只在“变脸中”扣：先扣第 1 分钟，之后每满 1 分钟扣一次，不足 1 分钟按 1 分钟算。没有免费试用。
+- 实时换脸 1 元 = 10 积分，最低充值 39.9 元；灵活计费，根据算力压力安排，最高每分钟 10 积分，只在“变脸中”扣：先扣第 1 分钟，之后每满 1 分钟扣一次，不足 1 分钟按 1 分钟算。没有免费试用。
 - 在软件里微信扫码充值，付完自动到账。档位和价格以软件充值页为准。
 
 ## 隐私和数据
@@ -119,7 +119,7 @@ Get-FileHash .\Minteus-5.3.5-win64-portable.exe -Algorithm SHA256
 
 **Minteus** (Chinese name 变脸, *Bianlian*) is a real-time AI face swap app for Windows 10 and 11 (x64). It swaps the face in your webcam, phone camera, video file or picture with a character face in real time, and sends the result to OBS, streaming tools, Zoom, Tencent Meeting and browsers through its own virtual camera, **Mint Camera**. It can also record to MP4. A free mode puts cartoon heads on faces locally, without uploading anything.
 
-- **Download:** [Minteus-5.3.5-win64-portable.exe](https://github.com/Link2theWorld/Minteus/releases/download/v5.3.5/Minteus-5.3.5-win64-portable.exe) (portable, no installation) and [mint-camera-setup.exe](https://github.com/Link2theWorld/Minteus/releases/download/v5.3.5/mint-camera-setup.exe) (virtual camera component). Keep both in the same folder. SHA-256 sums are in [SHA256SUMS.txt](https://github.com/Link2theWorld/Minteus/releases/download/v5.3.5/SHA256SUMS.txt).
+- **Download:** [Minteus-5.3.6-win64-portable.exe](https://github.com/Link2theWorld/Minteus/releases/download/v5.3.6/Minteus-5.3.6-win64-portable.exe) (portable, no installation) and [mint-camera-setup.exe](https://github.com/Link2theWorld/Minteus/releases/download/v5.3.6/mint-camera-setup.exe) (virtual camera component). Keep both in the same folder. SHA-256 sums are in [SHA256SUMS.txt](https://github.com/Link2theWorld/Minteus/releases/download/v5.3.6/SHA256SUMS.txt).
 - **Not code-signed.** SmartScreen will probably warn. Check the SHA-256 with `Get-FileHash`, then choose *More info* and *Run anyway*.
 - **Two modes:** cloud face swap (needs an account and credits, billed per minute, no free trial) and local cartoon heads (free, processed on your PC).
 - **Account:** phone number and password; you must be 18 or older and accept the terms of use in the app. The interface is in Simplified Chinese only.
