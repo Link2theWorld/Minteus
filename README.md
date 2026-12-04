@@ -127,3 +127,9 @@ Get-FileHash .\Minteus-5.3.7-win64-portable.exe -Algorithm SHA256
 - **Licence:** Minteus is proprietary freeware ([LICENSE](LICENSE)). Mint Camera is a modified build of akvirtualcamera 9.1.3 under GPL-3.0; its full source is attached to every release.
 
 Website: <https://bl.mintryu.com/>
+
+## 联系 · Contact
+
+问题和建议请提 [Issue](https://github.com/Link2theWorld/Minteus/issues)，也欢迎 Pull Request；其他事情请发邮件到 [i@fand.dev](mailto:i@fand.dev)。
+
+Questions and suggestions: open an [issue](https://github.com/Link2theWorld/Minteus/issues); pull requests are welcome. Anything else: [i@fand.dev](mailto:i@fand.dev).
