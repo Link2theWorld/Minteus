@@ -12,7 +12,7 @@ Minteus itself is proprietary software; see [LICENSE](LICENSE). The third-party 
 | [Mint Camera](https://github.com/webcamoid/akvirtualcamera)（akvirtualcamera 9.1.3 修改版） | 9.1.3-mint.3 | GPL-3.0-or-later | 虚拟摄像头组件 `mint-camera-setup.exe`。Copyright (C) Gonzalo Exequiel Pedone。改动说明见安装目录的 `NOTICE.txt`，完整对应源代码 `mint-camera-9.1.3-mint.3-source.zip` 随每个发行版本发布 |
 | [MediaPipe Tasks Vision](https://github.com/google-ai-edge/mediapipe) | 1.1.1 | Apache-2.0 | 免费模式的人脸检测和人脸关键点（含 `face_landmarker.task`、`face_detector.tflite` 模型和 wasm 运行库） |
 | [React](https://github.com/facebook/react) | 18.3.1 | MIT | 界面 |
-| [Express](https://github.com/expressjs/express) | 4.21.2 | MIT | 只给本程序窗口用的本机后端 |
+| [Express](https://github.com/expressjs/express) | 4.22.3 | MIT | 只给本程序窗口用的本机后端 |
 | [node-qrcode](https://github.com/soldair/node-qrcode) | 1.5.4 | MIT | 手机当摄像头的配对二维码 |
 | [selfsigned](https://github.com/jfromaniello/selfsigned) | 5.5.0 | MIT | 手机当摄像头的局域网 HTTPS 证书 |
 | 云端换脸服务 Web SDK | 1.1.5 | MIT | 实时换脸的连接和画面传输；它再用到下表里的 Agora、TRTC、火山引擎 RTC 和腾讯云 COS 的 Web SDK |
@@ -56,7 +56,7 @@ Minteus itself is proprietary software; see [LICENSE](LICENSE). The third-party 
 | [asn1js](https://github.com/PeculiarVentures/ASN1.js) | 3.1.0 | BSD-3-Clause |
 | [asynckit](https://github.com/alexindigo/asynckit) | 0.4.0 | MIT |
 | [axios](https://github.com/axios/axios) | 1.21.0 | MIT |
-| [body-parser](https://github.com/expressjs/body-parser) | 1.20.3 | MIT |
+| [body-parser](https://github.com/expressjs/body-parser) | 1.20.9 | MIT |
 | [bytes](https://github.com/visionmedia/bytes.js) | 3.1.2 | MIT |
 | [bytestreamjs](https://github.com/PeculiarVentures/ByteStream.js) | 2.0.1 | BSD-3-Clause |
 | [call-bind-apply-helpers](https://github.com/ljharb/call-bind-apply-helpers) | 1.0.2 | MIT |
@@ -91,7 +91,7 @@ Minteus itself is proprietary software; see [LICENSE](LICENSE). The third-party 
 | [escape-html](https://github.com/component/escape-html) | 1.0.3 | MIT |
 | [etag](https://github.com/jshttp/etag) | 1.8.1 | MIT |
 | [eventemitter3](https://github.com/primus/eventemitter3) | 4.0.7 | MIT |
-| [express](https://github.com/expressjs/express) | 4.21.2 | MIT |
+| [express](https://github.com/expressjs/express) | 4.22.3 | MIT |
 | [fast-xml-parser](https://github.com/NaturalIntelligence/fast-xml-parser) | 4.5.0 | MIT |
 | [fetch-blob](https://github.com/node-fetch/fetch-blob) | 3.2.0 | MIT |
 | [finalhandler](https://github.com/pillarjs/finalhandler) | 1.3.1 | MIT |
@@ -109,7 +109,7 @@ Minteus itself is proprietary software; see [LICENSE](LICENSE). The third-party 
 | [has-symbols](https://github.com/inspect-js/has-symbols) | 1.1.0 | MIT |
 | [has-tostringtag](https://github.com/inspect-js/has-tostringtag) | 1.0.2 | MIT |
 | [hasown](https://github.com/inspect-js/hasOwn) | 2.0.4 | MIT |
-| [http-errors](https://github.com/jshttp/http-errors) | 2.0.0 | MIT |
+| [http-errors](https://github.com/jshttp/http-errors) | 2.0.0、2.0.1 | MIT |
 | [https-proxy-agent](https://github.com/TooTallNate/node-https-proxy-agent) | 5.0.1 | MIT |
 | [iconv-lite](https://github.com/ashtuchkin/iconv-lite) | 0.4.24 | MIT |
 | [inherits](https://github.com/isaacs/inherits) | 2.0.4 | ISC |
@@ -131,7 +131,7 @@ Minteus itself is proprietary software; see [LICENSE](LICENSE). The third-party 
 | [ms](https://github.com/vercel/ms) | 2.1.3 | MIT |
 | [negotiator](https://github.com/jshttp/negotiator) | 0.6.3 | MIT |
 | [node-domexception](https://github.com/jimmywarting/node-domexception) | 1.0.0 | MIT |
-| [object-inspect](https://github.com/inspect-js/object-inspect) | 1.13.4 | MIT |
+| [object-inspect](https://github.com/inspect-js/object-inspect) | 1.14.0 | MIT |
 | [on-finished](https://github.com/jshttp/on-finished) | 2.4.1 | MIT |
 | [p-limit](https://github.com/sindresorhus/p-limit) | 2.3.0 | MIT |
 | [p-locate](https://github.com/sindresorhus/p-locate) | 4.1.0 | MIT |
@@ -139,7 +139,7 @@ Minteus itself is proprietary software; see [LICENSE](LICENSE). The third-party 
 | [pako](https://github.com/nodeca/pako) | 2.2.0 | (MIT AND Zlib) |
 | [parseurl](https://github.com/pillarjs/parseurl) | 1.3.3 | MIT |
 | [path-exists](https://github.com/sindresorhus/path-exists) | 4.0.0 | MIT |
-| [path-to-regexp](https://github.com/pillarjs/path-to-regexp) | 0.1.12 | MIT |
+| [path-to-regexp](https://github.com/pillarjs/path-to-regexp) | 0.1.13 | MIT |
 | [pkijs](https://github.com/PeculiarVentures/PKI.js) | 3.4.3 | BSD-3-Clause |
 | [pngjs](https://github.com/lukeapage/pngjs) | 5.0.0 | MIT |
 | [proxy-addr](https://github.com/jshttp/proxy-addr) | 2.0.8 | MIT |
@@ -147,9 +147,9 @@ Minteus itself is proprietary software; see [LICENSE](LICENSE). The third-party 
 | [pvtsutils](https://github.com/PeculiarVentures/pvtsutils) | 1.3.6 | MIT |
 | [pvutils](https://github.com/PeculiarVentures/pvutils) | 1.2.0 | MIT |
 | [qrcode](https://github.com/soldair/node-qrcode) | 1.5.4 | MIT |
-| [qs](https://github.com/ljharb/qs) | 6.13.0 | BSD-3-Clause |
+| [qs](https://github.com/ljharb/qs) | 6.16.3 | BSD-3-Clause |
 | [range-parser](https://github.com/jshttp/range-parser) | 1.2.1 | MIT |
-| [raw-body](https://github.com/stream-utils/raw-body) | 2.5.2 | MIT |
+| [raw-body](https://github.com/stream-utils/raw-body) | 2.5.3 | MIT |
 | [react](https://github.com/facebook/react) | 18.3.1 | MIT |
 | [react-dom](https://github.com/facebook/react) | 18.3.1 | MIT |
 | [reflect-metadata](https://github.com/rbuckton/reflect-metadata) | 0.2.2 | Apache-2.0 |
@@ -168,7 +168,7 @@ Minteus itself is proprietary software; see [LICENSE](LICENSE). The third-party 
 | [side-channel-list](https://github.com/ljharb/side-channel-list) | 1.0.1 | MIT |
 | [side-channel-map](https://github.com/ljharb/side-channel-map) | 1.0.1 | MIT |
 | [side-channel-weakmap](https://github.com/ljharb/side-channel-weakmap) | 1.0.2 | MIT |
-| [statuses](https://github.com/jshttp/statuses) | 2.0.1 | MIT |
+| [statuses](https://github.com/jshttp/statuses) | 2.0.1、2.0.2 | MIT |
 | [string-width](https://github.com/sindresorhus/string-width) | 4.2.3 | MIT |
 | [strip-ansi](https://github.com/chalk/strip-ansi) | 6.0.1 | MIT |
 | [strnum](https://github.com/NaturalIntelligence/strnum) | 1.1.2 | MIT |
