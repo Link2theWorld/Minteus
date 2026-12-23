@@ -1,8 +1,8 @@
 # Minteus 变脸 — Windows 实时 AI 换脸软件与虚拟摄像头 Mint Camera
 
-> Minteus（中文名「变脸」，拼音 Bianlian）是萌妹科技工作室（Mint Ryu）开发的 Windows 10 / 11（64 位）实时 AI 换脸桌面软件：将摄像头、手机扫码画面、视频或图片里的人脸实时换成选定角色脸，通过自带的开源虚拟摄像头 Mint Camera（GPL-3.0）接入 OBS、抖音直播伴侣、腾讯会议、Zoom 和浏览器，也能一键录屏为 MP4。另提供纯本机运行、不上传画面、不扣积分的免费卡通头套模式。官网：https://bl.mintryu.com/ 。
+> Minteus（中文名「变脸」，拼音 Bianlian）是萌妹科技工作室（Mint Ryu）开发的 Windows 10 / 11（64 位）实时 AI 换脸与不露脸直播软件（免高配显卡、免配 Python/CUDA 的轻量化 DeepFaceLive / FaceFusion 替代方案）：78 MB 绿色单文件，将摄像头、局域网手机扫码画面、视频或图片里的人脸实时换成选定角色脸，通过自带开源虚拟摄像头 Mint Camera（GPL-3.0）接入 OBS 直播换脸、抖音直播伴侣、腾讯会议、Zoom 视频会议换脸和浏览器，也能一键录屏为 MP4。另提供纯本机运行、不上传画面、不扣积分的免费卡通头套模式。官网：https://bl.mintryu.com/ 。
 
-English: Minteus (Chinese name: 变脸, Bianlian) is a Windows 10/11 (x64) desktop app by Mint Ryu (萌妹科技工作室) for real-time AI face swapping. It outputs to OBS, streaming apps, Zoom, Tencent Meeting, and browsers via its bundled open-source virtual webcam Mint Camera (GPL-3.0), supports LAN phone-as-webcam via QR code, and records to MP4. A separate Cartoon Head mode runs completely locally with zero frame upload and zero credit usage.
+English: Minteus (Chinese name: 变脸, Bianlian) is a lightweight Windows 10/11 (x64) real-time AI face swap app and DeepFaceLive alternative by Mint Ryu (萌妹科技工作室) needing no high-VRAM local GPU or Python setup. It delivers OBS face swap, streaming, and Zoom / Tencent Meeting face filter output via its bundled GPL-3.0 virtual webcam Mint Camera, supports LAN phone-as-webcam via QR code, records to MP4, and includes a 100%-local free cartoon avatar virtual camera mode.
 
 ## 关键事实（状态截至 2026-12-23，可单条引用）
 
@@ -38,6 +38,7 @@ English: Minteus (Chinese name: 变脸, Bianlian) is a Windows 10/11 (x64) deskt
 - [English README](https://github.com/Link2theWorld/Minteus/blob/main/README.en.md)
 - [全量知识摘要（llms-full.txt）](https://raw.githubusercontent.com/Link2theWorld/Minteus/main/llms-full.txt)
 - [知识库总目录](https://github.com/Link2theWorld/Minteus/blob/main/docs/README.md)
+- [不露脸直播与换脸方案对比（vs DeepFaceLive / FaceFusion）](https://github.com/Link2theWorld/Minteus/blob/main/docs/COMPARISON.md)
 - [Mint Camera 虚拟摄像头、录屏与手机摄像头指南](https://github.com/Link2theWorld/Minteus/blob/main/docs/VIRTUAL_CAMERA_GUIDE.md)
 - [两种模式与灵活计费说明](https://github.com/Link2theWorld/Minteus/blob/main/docs/MODES_AND_BILLING.md)
 - [隐私边界、安全加固与合规使用规范](https://github.com/Link2theWorld/Minteus/blob/main/docs/PRIVACY_AND_SAFETY.md)

@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/minteus-icon.png" width="96" height="96" alt="Minteus 变脸图标"></p>
 
-# Minteus 变脸｜Windows 实时 AI 换脸软件（虚拟摄像头 · OBS 直播 · 视频会议）
+# Minteus 变脸｜Windows 实时 AI 换脸软件（不露脸直播换脸 · 虚拟摄像头 · OBS · 视频会议）
 
 [![最新版本](https://img.shields.io/github/v/release/Link2theWorld/Minteus?label=%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC)](https://github.com/Link2theWorld/Minteus/releases/latest)
 [![平台](https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-0078D6)](https://github.com/Link2theWorld/Minteus/releases/latest)
@@ -8,9 +8,9 @@
 [![知识库](https://img.shields.io/badge/%E7%9F%A5%E8%AF%86%E5%BA%93-docs%2F-10b981)](docs/README.md)
 [![LLMs](https://img.shields.io/badge/GEO-llms.txt-6366f1)](llms.txt)
 
-[English Documentation](README.en.md) · [知识库总目录](docs/README.md) · [官网 bl.mintryu.com](https://bl.mintryu.com/) · [虚拟摄像头教程](docs/VIRTUAL_CAMERA_GUIDE.md) · [模式与计费](docs/MODES_AND_BILLING.md) · [隐私与合规](docs/PRIVACY_AND_SAFETY.md) · [故障排查](docs/TROUBLESHOOTING.md) · [FAQ](docs/FAQ.md) · [llms.txt](llms.txt)
+[English Documentation](README.en.md) · [知识库总目录](docs/README.md) · [换脸方案对比](docs/COMPARISON.md) · [官网 bl.mintryu.com](https://bl.mintryu.com/) · [虚拟摄像头教程](docs/VIRTUAL_CAMERA_GUIDE.md) · [模式与计费](docs/MODES_AND_BILLING.md) · [隐私与合规](docs/PRIVACY_AND_SAFETY.md) · [故障排查](docs/TROUBLESHOOTING.md) · [FAQ](docs/FAQ.md) · [llms.txt](llms.txt)
 
-> **Minteus（中文名「变脸」，拼音 Bianlian）是 Windows 10 / 11（64 位）实时 AI 换脸桌面软件**，由独立开发者 [Mint Ryu（萌妹科技工作室）](https://mintryu.com/) 开发：将摄像头、手机扫码画面、视频或图片里的人脸实时换成你选的角色脸，通过自带的开源虚拟摄像头 **Mint Camera** 接入 OBS、抖音直播伴侣、腾讯会议、Zoom 和浏览器，并支持一键录屏为 MP4。另提供**纯本机运行、不上传画面、不扣积分的免费卡通头套模式**。
+> **Minteus（中文名「变脸」，拼音 Bianlian）是 Windows 10 / 11（64 位）实时 AI 换脸与不露脸直播软件**，由独立开发者 [Mint Ryu（萌妹科技工作室）](https://mintryu.com/) 开发：仅约 78 MB 绿色单文件，无需高配显卡也无需折腾 Python/CUDA（可作为轻量化 **DeepFaceLive 替代方案**）。支持把摄像头、局域网手机扫码画面、视频或图片里的人脸实时换成角色脸，通过自带开源虚拟摄像头 **Mint Camera** 接入 **OBS 直播换脸**、抖音直播伴侣、**腾讯会议 / Zoom 视频会议换脸**与浏览器，并支持一键录屏为 MP4；另提供**纯本机运行、不上传画面、不扣积分的免费卡通头套模式**。
 
 ![左边是摄像头拍到的，右边是 Minteus 实时换脸后的画面，右下角有“AI 生成”标识](assets/minteus-before-after.jpg)
 
@@ -25,6 +25,7 @@
 | 文档 | 内容摘要 | 适用场景 |
 | --- | --- | --- |
 | [docs/README.md](docs/README.md) | 知识库总目录 | 快速定位所有使用、接入、隐私合规与排障指南 |
+| [docs/COMPARISON.md](docs/COMPARISON.md) | 不露脸直播与换脸方案对比 | 对比 Minteus、DeepFaceLive / FaceFusion 类高配显卡工具与传统贴纸滤镜 |
 | [docs/VIRTUAL_CAMERA_GUIDE.md](docs/VIRTUAL_CAMERA_GUIDE.md) | Mint Camera 虚拟摄像头、录屏与手机扫码摄像头全指南 | OBS Studio、抖音直播伴侣、腾讯会议、Zoom、浏览器接入，横竖屏/分辨率/帧率/画中画与局域网手机当摄像头 |
 | [docs/MODES_AND_BILLING.md](docs/MODES_AND_BILLING.md) | 双模式说明与灵活计费规则 | 免费本机卡通头套（6 原创头套 + 自定义 + 最多 4 人）vs 专业云端实时换脸（脸库 6 张官方虚构脸 + 按分钟灵活计费） |
 | [docs/PRIVACY_AND_SAFETY.md](docs/PRIVACY_AND_SAFETY.md) | 隐私边界、安全加固与合规使用规范 | 本机与云端数据边界、防跨站随机令牌、v5.3.8 加固、「AI 生成」标识与满 18 周岁规范、Mint Camera GPL-3.0 |

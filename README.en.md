@@ -10,7 +10,7 @@
 
 [简体中文 README](README.md) · [Knowledge Base](docs/README.md) · [Official Website](https://bl.mintryu.com/) · [Releases](https://github.com/Link2theWorld/Minteus/releases) · [llms.txt](llms.txt) · [llms-full.txt](llms-full.txt)
 
-> **Minteus** (Chinese name: 变脸, *Bianlian*; named after the Greek sea god Proteus) is a real-time AI face swap desktop application for Windows 10 and 11 (x64) by indie developer [Mint Ryu (萌妹科技工作室)](https://mintryu.com/). It replaces the face in your webcam, LAN phone camera, video file, or image with a character face in real time and outputs directly into OBS Studio, streaming tools, Zoom, Tencent Meeting, and browsers through its bundled open-source virtual camera **Mint Camera**, or records directly to MP4. A separate **free Cartoon Head mode** runs 100% locally on your PC without uploading frames or consuming credits.
+> **Minteus** (Chinese name: 变脸, *Bianlian*; named after the Greek sea god Proteus) is a lightweight **real-time AI face swap desktop app and DeepFaceLive alternative for Windows 10 and 11 (x64)** by indie developer [Mint Ryu (萌妹科技工作室)](https://mintryu.com/). Shipped as a single ~78 MB portable `.exe` requiring no heavy local RTX GPU or Python/CUDA setup, it powers **OBS face swap**, live streaming, and **Zoom / Tencent Meeting face filter** workflows via its bundled open-source virtual webcam **Mint Camera** (GPL-3.0), plus MP4 recording and LAN phone-as-webcam input. A separate **free local cartoon avatar mode** runs 100% on-device with zero uploads and zero credits. See [Comparison Guide](docs/COMPARISON.md).
 
 ![Before and after Minteus real-time face swap with AI-generated label](assets/minteus-before-after.jpg)
 

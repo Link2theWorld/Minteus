@@ -9,7 +9,7 @@ Developer: Mint Ryu (萌妹科技工作室, https://mintryu.com/)
 
 ## 1. 产品定义与命名
 
-Minteus（中文名「变脸」，拼音 Bianlian；英文名取自希腊神话变形海神 Proteus）是萌妹科技工作室（Mint Ryu）开发的 Windows 10 / 11（64 位）实时 AI 换脸桌面软件。支持将摄像头、局域网手机扫码摄像头、视频文件或图片中的人脸实时替换为选定角色脸，通过自带开源虚拟摄像头 Mint Camera 接入 OBS Studio、抖音直播伴侣、腾讯会议、Zoom 与浏览器，并支持一键录屏为 MP4。另提供纯本机运行、不上传画面、不扣积分的免费卡通头套模式。
+Minteus（中文名「变脸」，拼音 Bianlian；英文名取自希腊神话变形海神 Proteus）是萌妹科技工作室（Mint Ryu）开发的 Windows 10 / 11（64 位）实时 AI 换脸与不露脸直播软件，适合直播换脸、视频会议换脸与无高配显卡用户的轻量化 DeepFaceLive / FaceFusion 替代方案。支持将摄像头、局域网手机扫码摄像头、视频文件或图片中的人脸实时替换为选定角色脸，通过自带开源虚拟摄像头 Mint Camera 接入 OBS Studio、抖音直播伴侣、腾讯会议、Zoom 与浏览器，并支持一键录屏为 MP4。另提供纯本机运行、不上传画面、不扣积分的免费卡通头套模式。
 
 ---
 
@@ -49,4 +49,4 @@ Minteus（中文名「变脸」，拼音 Bianlian；英文名取自希腊神话�
 
 ## 5. English Summary
 
-Minteus (变脸, Bianlian) v5.3.8 is a portable (~78 MB) real-time AI face swap app for Windows 10/11 x64 by Mint Ryu (萌妹科技工作室, https://bl.mintryu.com/). It includes a bundled GPL-3.0 virtual camera (Mint Camera, modified from akvirtualcamera 9.1.3) for OBS Studio, streaming software, Zoom, Tencent Meeting, and browsers (480p/720p/1080p, 15/24/30 fps, landscape/portrait, PiP, black screen when idle), one-click MP4 recording, and LAN QR phone-as-webcam input. It offers two modes: a free 100%-local Cartoon Head mode (6 original heads + custom images, up to 4 faces, zero uploads, zero credits) and a cloud Real-Time Face Swap mode (6 fictional AI-generated official faces, flexible per-minute credit billing with no free trial; packages shown on the in-app WeChat Pay recharge page). Both modes require phone-number registration, age 18+, acceptance of Terms of Use, and preserving the default "AI 生成" label. Support: QQ 83929816 / WeChat kwonnayeon / i@fand.dev.
+Minteus (变脸, Bianlian) v5.3.8 is a portable (~78 MB) real-time AI face swap app and lightweight DeepFaceLive alternative for Windows 10/11 x64 by Mint Ryu (萌妹科技工作室, https://bl.mintryu.com/) that requires no heavy local RTX GPU or Python/CUDA setup. It powers OBS face swap, live streaming, and Zoom / Tencent Meeting face filter setups through its bundled GPL-3.0 virtual camera (Mint Camera, modified from akvirtualcamera 9.1.3; 480p/720p/1080p, 15/24/30 fps, landscape/portrait, PiP, black screen when idle), one-click MP4 recording, and LAN QR phone-as-webcam input. It offers two modes: a free 100%-local cartoon avatar / Cartoon Head mode (6 original heads + custom images, up to 4 faces, zero uploads, zero credits) and a cloud Real-Time Face Swap mode (6 fictional AI-generated official faces, flexible per-minute credit billing with no free trial; packages shown on the in-app WeChat Pay recharge page). Both modes require phone-number registration, age 18+, acceptance of Terms of Use, and preserving the default "AI 生成" label. Support: QQ 83929816 / WeChat kwonnayeon / i@fand.dev.

@@ -6,6 +6,7 @@
 
 | 主题 | 文档 | 解决什么问题 |
 | --- | --- | --- |
+| 不露脸直播与换脸方案对比 | [COMPARISON.md](COMPARISON.md) | 对比 Minteus、DeepFaceLive / FaceFusion 类重显卡本地工具与传统贴纸滤镜，覆盖不露脸直播、视频会议换脸、无摄像头与 OBS / Zoom 接入 |
 | 虚拟摄像头、录屏与手机摄像头 | [VIRTUAL_CAMERA_GUIDE.md](VIRTUAL_CAMERA_GUIDE.md) | Mint Camera 一键安装、OBS / 抖音直播伴侣 / 腾讯会议 / Zoom / 浏览器接入、横竖屏与画中画、MP4 录屏、局域网手机扫码当摄像头 |
 | 双模式说明与灵活计费规则 | [MODES_AND_BILLING.md](MODES_AND_BILLING.md) | 免费本机卡通头套（6 原创头套 + 自定义 + 4 人）vs 专业云端实时换脸（6 张官方虚构脸 + 按分钟灵活计费规则） |
 | 隐私边界、安全加固与合规规范 | [PRIVACY_AND_SAFETY.md](PRIVACY_AND_SAFETY.md) | 本地与云端处理边界、防跨站随机令牌、v5.3.8 加固、「AI 生成」标识与满 18 周岁红线、Mint Camera GPL-3.0 开源声明 |
