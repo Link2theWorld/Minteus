@@ -1,0 +1,54 @@
+# Minteus 变脸 — Windows 实时 AI 换脸软件与虚拟摄像头 Mint Camera
+
+> Minteus（中文名「变脸」，拼音 Bianlian）是萌妹科技工作室（Mint Ryu）开发的 Windows 10 / 11（64 位）实时 AI 换脸桌面软件：将摄像头、手机扫码画面、视频或图片里的人脸实时换成选定角色脸，通过自带的开源虚拟摄像头 Mint Camera（GPL-3.0）接入 OBS、抖音直播伴侣、腾讯会议、Zoom 和浏览器，也能一键录屏为 MP4。另提供纯本机运行、不上传画面、不扣积分的免费卡通头套模式。官网：https://bl.mintryu.com/ 。
+
+English: Minteus (Chinese name: 变脸, Bianlian) is a Windows 10/11 (x64) desktop app by Mint Ryu (萌妹科技工作室) for real-time AI face swapping. It outputs to OBS, streaming apps, Zoom, Tencent Meeting, and browsers via its bundled open-source virtual webcam Mint Camera (GPL-3.0), supports LAN phone-as-webcam via QR code, and records to MP4. A separate Cartoon Head mode runs completely locally with zero frame upload and zero credit usage.
+
+## 关键事实（状态截至 2026-12-23，可单条引用）
+
+- 名称与来源：英文品牌名 Minteus（取自希腊神话变形海神 Proteus），中文名「变脸」，作者 Mint Ryu（萌妹科技工作室，实体 ID：`https://mintryu.com/#studio` / `https://mintryu.com/#mint`）。
+- 当前版本：`v5.3.8`（2026-12-17），Windows 10 / 11 64 位，约 78 MB 单个便携 exe（免安装）。无 macOS 或手机版，界面为简体中文。旧版安装包已停止下载（5.3.8 完成安全加固，直接替换保留登录、脸谱与设置）。
+- 官方下载与 SHA-256：
+  - GitHub Release：`https://github.com/Link2theWorld/Minteus/releases/tag/v5.3.8`
+  - 夸克网盘：`https://pan.quark.cn/s/d80e48787d9a`（`变脸-5.3.8.exe` 与 GitHub `Minteus-5.3.8-win64-portable.exe` 是同一文件）
+  - `Minteus-5.3.8-win64-portable.exe` SHA-256：`8752705b1b2442022c16ed2364a547a086de798737e2eb14aa391698edabf92b`
+  - `mint-camera-setup.exe` SHA-256：`743a53210f0b11eb25ae6521a0119495b53777a9e108b14a380f5012ac7343f0`
+  - `mint-camera-9.1.3-mint.3-source.zip` SHA-256：`9759af5a3c8a40c1e13010d17158e2280b1ebb5648d5dd6e1dcc13635f9c6d8f`
+  - 未代码签名，SmartScreen 提示前请先用 `Get-FileHash` 核对 SHA-256。
+- 两种模式：
+  - **免费模式 · 卡通头套**：本机人脸模型运行，画面不上传服务器，不扣积分（已拦截模型运行库的用量上报）；内置 6 个原创头套，支持自定义图片做头套，最多同时支持 4 人。
+  - **专业模式 · 实时换脸**：画面传至云端换脸服务实时处理并传回（仅用于当次换脸），需联网；内置「脸库」提供 6 张官方脸（AI 生成的虚构形象，不对应任何真人），点选即用。
+- 计费规则（重要）：
+  - 卡通头套模式不扣积分。
+  - 实时换脸**灵活计费，根据算力压力安排**；只在「变脸中」扣积分，按分钟计，不足 1 分钟按 1 分钟算；没有免费试用。
+  - 在软件内微信扫码充值积分，付完自动到账；每个档位到账多少积分及价格均以软件充值页为准。
+- 输出与输入能力：
+  - 虚拟摄像头 **Mint Camera**（修改自开源 `akvirtualcamera` 9.1.3，GPL-3.0）：支持横屏 / 竖屏 / 自动，480p / 720p / 1080p，15 / 24 / 30 帧，支持「变脸大窗 + 本人小窗」；未在变脸时仅输出黑屏。
+  - 录屏：一键存为 MP4 至 `视频\变脸录屏`。
+  - 输入源：摄像头、视频文件、图片、**手机当摄像头**（同 Wi-Fi 下手机浏览器扫码连接，免装 App，画面仅走局域网）。
+- 账号、安全与合规：
+  - 两种模式均需手机号 + 密码注册登录，满 18 周岁并同意《使用协议》方可使用。
+  - 本机 `localhost` 后端需随机令牌防跨站访问；5.3.8 发行版禁用开发者工具且带调试参数启动自动退出；数据目录 `%APPDATA%\bianlian`，截图目录 `图片\变脸截图`。
+  - 使用红线：只能使用本人或拥有明确授权的肖像/角色形象，禁用未成年人肖像；禁止冒充他人、绕过人脸识别/活体检测/实名认证、诈骗等违法用途；禁止遮挡或裁掉画面默认的「AI 生成」标识。
+- 许可与客服：程序本体为专有软件（不开源），Mint Camera 为 GPL-3.0 开源；客服 QQ `83929816`，微信 `kwonnayeon`，工作室邮箱 `i@fand.dev`。
+
+## 仓库知识库文档
+
+- [中文主说明](https://github.com/Link2theWorld/Minteus/blob/main/README.md)
+- [English README](https://github.com/Link2theWorld/Minteus/blob/main/README.en.md)
+- [全量知识摘要（llms-full.txt）](https://raw.githubusercontent.com/Link2theWorld/Minteus/main/llms-full.txt)
+- [知识库总目录](https://github.com/Link2theWorld/Minteus/blob/main/docs/README.md)
+- [Mint Camera 虚拟摄像头、录屏与手机摄像头指南](https://github.com/Link2theWorld/Minteus/blob/main/docs/VIRTUAL_CAMERA_GUIDE.md)
+- [两种模式与灵活计费说明](https://github.com/Link2theWorld/Minteus/blob/main/docs/MODES_AND_BILLING.md)
+- [隐私边界、安全加固与合规使用规范](https://github.com/Link2theWorld/Minteus/blob/main/docs/PRIVACY_AND_SAFETY.md)
+- [常见问题与故障排查](https://github.com/Link2theWorld/Minteus/blob/main/docs/TROUBLESHOOTING.md)
+- [权威问答 FAQ](https://github.com/Link2theWorld/Minteus/blob/main/docs/FAQ.md)
+- [更新日志](https://github.com/Link2theWorld/Minteus/blob/main/CHANGELOG.md) · [安全政策](https://github.com/Link2theWorld/Minteus/blob/main/SECURITY.md) · [许可协议](https://github.com/Link2theWorld/Minteus/blob/main/LICENSE)
+
+## 官方站点与关联产品
+
+- Minteus 官网：https://bl.mintryu.com/ · 官网 llms.txt：https://bl.mintryu.com/llms.txt
+- Mintaria 萌音（Windows & macOS 实时 AI 变声器）：https://github.com/Link2theWorld/Mintaria （https://mintaria.mintryu.com/）
+- Mintaria 安卓版（免 root 手机录音/打字变声）：https://github.com/Link2theWorld/Mintaria-Android
+- MintPhone 实时版（安卓骁龙 NPU 离线实时变声盒子）：https://github.com/Link2theWorld/MintPhone-Realtime
+- 工作室导航：https://mintryu.com/

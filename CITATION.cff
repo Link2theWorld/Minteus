@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you reference Minteus, please cite it using the metadata below."
+type: software
+title: "Minteus (变脸): Real-Time AI Face Swap and Virtual Camera for Windows"
+abstract: >-
+  Minteus (Chinese name: 变脸, Bianlian) is a real-time AI face swap desktop application
+  for Windows 10 and 11 (x64) with a bundled GPL-3.0 virtual webcam (Mint Camera) for
+  OBS Studio, streaming tools, Zoom, Tencent Meeting, and browsers, plus MP4 recording,
+  LAN QR phone-as-webcam input, and a free 100%-local cartoon head mode. Output carries
+  an AI-generated label by default.
+authors:
+  - name: "Mint Ryu (YUSUHAO)"
+    website: "https://mintryu.com/"
+    email: "i@fand.dev"
+version: "5.3.8"
+date-released: 2026-12-17
+repository-code: "https://github.com/Link2theWorld/Minteus"
+url: "https://bl.mintryu.com/"
+license-url: "https://github.com/Link2theWorld/Minteus/blob/main/LICENSE"
+keywords:
+  - Minteus
+  - 变脸
+  - Bianlian
+  - real-time AI face swap
+  - virtual camera
+  - Mint Camera
+  - OBS
+  - live streaming
+  - video conferencing
+  - Zoom
+  - Tencent Meeting
+  - Windows
+  - cartoon avatar
+  - 实时AI换脸
+  - 虚拟摄像头
