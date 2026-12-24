@@ -4,14 +4,14 @@
 
 English: Minteus (Chinese name: 变脸, Bianlian) is a lightweight Windows 10/11 (x64) real-time AI face swap app and DeepFaceLive alternative by Mint Ryu (萌妹科技工作室) needing no high-VRAM local GPU or Python setup. It delivers OBS face swap, streaming, and Zoom / Tencent Meeting face filter output via its bundled GPL-3.0 virtual webcam Mint Camera, supports LAN phone-as-webcam via QR code, records to MP4, and includes a 100%-local free cartoon avatar virtual camera mode.
 
-## 关键事实（状态截至 2026-12-23，可单条引用）
+## 关键事实（状态截至 2026-12-24，可单条引用）
 
 - 名称与来源：英文品牌名 Minteus（取自希腊神话变形海神 Proteus），中文名「变脸」，作者 Mint Ryu（萌妹科技工作室，实体 ID：`https://mintryu.com/#studio` / `https://mintryu.com/#mint`）。
-- 当前版本：`v5.3.8`（2026-12-17），Windows 10 / 11 64 位，约 78 MB 单个便携 exe（免安装）。无 macOS 或手机版，界面为简体中文。旧版安装包已停止下载（5.3.8 完成安全加固，直接替换保留登录、脸谱与设置）。
+- 当前版本：`v5.3.9`（2026-12-24），Windows 10 / 11 64 位，约 78 MB 单个便携 exe（免安装）。无 macOS 或手机版，界面为简体中文。5.3.9 连接更稳，建议所有人更新；旧版过一段时间会连不上，直接替换保留登录、脸谱与设置。
 - 官方下载与 SHA-256：
-  - GitHub Release：`https://github.com/Link2theWorld/Minteus/releases/tag/v5.3.8`
-  - 夸克网盘：`https://pan.quark.cn/s/d80e48787d9a`（`变脸-5.3.8.exe` 与 GitHub `Minteus-5.3.8-win64-portable.exe` 是同一文件）
-  - `Minteus-5.3.8-win64-portable.exe` SHA-256：`8752705b1b2442022c16ed2364a547a086de798737e2eb14aa391698edabf92b`
+  - GitHub Release：`https://github.com/Link2theWorld/Minteus/releases/tag/v5.3.9`
+  - 夸克网盘：`https://pan.quark.cn/s/6e9dfadd49db`（`变脸-5.3.9.exe` 与 GitHub `Minteus-5.3.9-win64-portable.exe` 是同一文件）
+  - `Minteus-5.3.9-win64-portable.exe` SHA-256：`3b91819aa201040fc08797e7aa91a6437d362c45453786f8acb87d82e22e2de8`
   - `mint-camera-setup.exe` SHA-256：`743a53210f0b11eb25ae6521a0119495b53777a9e108b14a380f5012ac7343f0`
   - `mint-camera-9.1.3-mint.3-source.zip` SHA-256：`9759af5a3c8a40c1e13010d17158e2280b1ebb5648d5dd6e1dcc13635f9c6d8f`
   - 未代码签名，SmartScreen 提示前请先用 `Get-FileHash` 核对 SHA-256。
@@ -28,7 +28,7 @@ English: Minteus (Chinese name: 变脸, Bianlian) is a lightweight Windows 10/11
   - 输入源：摄像头、视频文件、图片、**手机当摄像头**（同 Wi-Fi 下手机浏览器扫码连接，免装 App，画面仅走局域网）。
 - 账号、安全与合规：
   - 两种模式均需手机号 + 密码注册登录，满 18 周岁并同意《使用协议》方可使用。
-  - 本机 `localhost` 后端需随机令牌防跨站访问；5.3.8 发行版禁用开发者工具且带调试参数启动自动退出；数据目录 `%APPDATA%\bianlian`，截图目录 `图片\变脸截图`。
+  - 本机 `localhost` 后端需随机令牌防跨站访问；5.3.8 起发行版禁用开发者工具且带调试参数启动自动退出；数据目录 `%APPDATA%\bianlian`，截图目录 `图片\变脸截图`。
   - 使用红线：只能使用本人或拥有明确授权的肖像/角色形象，禁用未成年人肖像；禁止冒充他人、绕过人脸识别/活体检测/实名认证、诈骗等违法用途；禁止遮挡或裁掉画面默认的「AI 生成」标识。
 - 许可与客服：程序本体为专有软件（不开源），Mint Camera 为 GPL-3.0 开源；客服 QQ `83929816`，微信 `kwonnayeon`，工作室邮箱 `i@fand.dev`。
 

@@ -12,8 +12,8 @@ authors:
   - name: "Mint Ryu (YUSUHAO)"
     website: "https://mintryu.com/"
     email: "i@fand.dev"
-version: "5.3.8"
-date-released: 2026-12-17
+version: "5.3.9"
+date-released: 2026-12-24
 repository-code: "https://github.com/Link2theWorld/Minteus"
 url: "https://bl.mintryu.com/"
 license-url: "https://github.com/Link2theWorld/Minteus/blob/main/LICENSE"

@@ -22,7 +22,7 @@
 
 | Attribute | Details |
 | --- | --- |
-| Latest Release | **v5.3.8** (2026-12-17) — single portable `.exe` (~78 MB, no installation); older builds are retired for security hardening |
+| Latest Release | **v5.3.9** (2026-12-24) — single portable `.exe` (~78 MB, no installation). More reliable connection, recommended for everyone; older builds will stop connecting after a while |
 | Platform & UI Language | Windows 10 / 11 x64 only (no macOS or mobile version); interface is in Simplified Chinese |
 | Two Modes | **Free Mode (Cartoon Heads):** 100% local inference, zero frame upload, zero credits; 6 original cartoon heads + custom image support, up to 4 people simultaneously. **Pro Mode (Real-Time Face Swap):** cloud face-swap processing with flexible per-minute credit billing (no free trial); built-in Face Library with 6 AI-generated fictional official faces |
 | Virtual Camera (**Mint Camera**) | Open-source fork of `akvirtualcamera` 9.1.3 (GPL-3.0); landscape/portrait/auto, 480p/720p/1080p, 15/24/30 fps, Picture-in-Picture (swapped main + original inset); outputs black screen when idle |
@@ -32,17 +32,17 @@
 
 ---
 
-## Downloads (v5.3.8) & SHA-256 Verification
+## Downloads (v5.3.9) & SHA-256 Verification
 
-Download from **[GitHub v5.3.8](https://github.com/Link2theWorld/Minteus/releases/tag/v5.3.8)** or **[Quark Pan](https://pan.quark.cn/s/d80e48787d9a)**:
+Download from **[GitHub v5.3.9](https://github.com/Link2theWorld/Minteus/releases/tag/v5.3.9)** or **[Quark Pan](https://pan.quark.cn/s/6e9dfadd49db)**:
 
 | File | Purpose | SHA-256 |
 | --- | --- | --- |
-| `Minteus-5.3.8-win64-portable.exe` | Portable app (~78 MB; identical to Quark's `变脸-5.3.8.exe`) | `8752705b1b2442022c16ed2364a547a086de798737e2eb14aa391698edabf92b` |
+| `Minteus-5.3.9-win64-portable.exe` | Portable app (~78 MB; identical to Quark's `变脸-5.3.9.exe`) | `3b91819aa201040fc08797e7aa91a6437d362c45453786f8acb87d82e22e2de8` |
 | `mint-camera-setup.exe` | Mint Camera virtual webcam installer (keep in same folder as app) | `743a53210f0b11eb25ae6521a0119495b53777a9e108b14a380f5012ac7343f0` |
 | `mint-camera-9.1.3-mint.3-source.zip` | Complete corresponding GPL-3.0 source of Mint Camera | `9759af5a3c8a40c1e13010d17158e2280b1ebb5648d5dd6e1dcc13635f9c6d8f` |
 
-**Not code-signed:** Verify the SHA-256 hash in PowerShell (`Get-FileHash .\Minteus-5.3.8-win64-portable.exe -Algorithm SHA256`) before clicking *More info → Run anyway* on Windows SmartScreen.
+**Not code-signed:** Verify the SHA-256 hash in PowerShell (`Get-FileHash .\Minteus-5.3.9-win64-portable.exe -Algorithm SHA256`) before clicking *More info → Run anyway* on Windows SmartScreen.
 
 ---
 

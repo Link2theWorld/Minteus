@@ -6,7 +6,7 @@
 
 ## 一、一键安装 Mint Camera
 
-1. 下载程序本体（`Minteus-5.3.8-win64-portable.exe` 或夸克 `变脸-5.3.8.exe`）和虚拟摄像头安装组件 `mint-camera-setup.exe`，**把两个文件放进同一个文件夹**。
+1. 下载程序本体（`Minteus-5.3.9-win64-portable.exe` 或夸克 `变脸-5.3.9.exe`）和虚拟摄像头安装组件 `mint-camera-setup.exe`，**把两个文件放进同一个文件夹**。
 2. 启动 Minteus 并登录后，点击右上角的「**虚拟摄像头**」开关。
 3. 首次开启时，程序会自动在同目录查找 `mint-camera-setup.exe`，先将其复制到系统临时文件夹并**核对 SHA-256**（`743a53210f0b11eb25ae6521a0119495b53777a9e108b14a380f5012ac7343f0`），再向 Windows 请求一次管理员权限一键完成安装。
 4. 从 5.3.3 起 `mint-camera-setup.exe` 未变更，之前已装过的用户升级 Minteus 主程序时无需重装虚拟摄像头。

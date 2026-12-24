@@ -41,7 +41,7 @@ The local **Cartoon Head mode** is free and uses zero credits (6 built-in origin
 Cartoon Head mode runs 100% locally on your Windows PC and never uploads video frames (third-party face runtime telemetry is blocked). Real-Time Face Swap sends frames to the cloud face-swap service strictly for that live session.
 
 ### How do I use Minteus in OBS, Zoom, or Tencent Meeting?
-Keep `mint-camera-setup.exe` in the same folder as `Minteus-5.3.8-win64-portable.exe`, toggle **Virtual Camera** on in the top-right corner to install **Mint Camera** (GPL-3.0), restart OBS/Zoom/Tencent Meeting if it was already open, and select **Mint Camera** as your webcam.
+Keep `mint-camera-setup.exe` in the same folder as `Minteus-5.3.9-win64-portable.exe`, toggle **Virtual Camera** on in the top-right corner to install **Mint Camera** (GPL-3.0), restart OBS/Zoom/Tencent Meeting if it was already open, and select **Mint Camera** as your webcam.
 
 ### Does Minteus support macOS or mobile?
 No. Minteus currently runs only on 64-bit Windows 10 and Windows 11, and its UI is in Simplified Chinese. (If you have no PC webcam, you can scan a QR code in your phone browser over the same Wi-Fi LAN to use your phone as a camera input.)

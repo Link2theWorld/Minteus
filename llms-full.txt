@@ -15,13 +15,13 @@ Minteus（中文名「变脸」，拼音 Bianlian；英文名取自希腊神话�
 
 ## 2. 当前版本、下载与 SHA-256
 
-- 版本：v5.3.8（2026-12-17 发布，安全加固，禁用发行版开发者工具与调试启动参数，升级内置本机服务组件；旧版安装包已停止提供下载，直接替换保留登录、脸谱与设置）。
+- 版本：v5.3.9（2026-12-24 发布，连接更稳，建议所有人更新；旧版过一段时间会连不上，直接替换保留登录、脸谱与设置）。
 - 平台：Windows 10 / 11 64 位，约 78 MB 单个绿色便携 exe（免安装）；暂无 macOS 与手机版；界面为简体中文。
 - 官方下载：
-  - GitHub Release：https://github.com/Link2theWorld/Minteus/releases/tag/v5.3.8
-  - 夸克网盘：https://pan.quark.cn/s/d80e48787d9a（`变脸-5.3.8.exe` 与 GitHub `Minteus-5.3.8-win64-portable.exe` 为同一文件）
+  - GitHub Release：https://github.com/Link2theWorld/Minteus/releases/tag/v5.3.9
+  - 夸克网盘：https://pan.quark.cn/s/6e9dfadd49db（`变脸-5.3.9.exe` 与 GitHub `Minteus-5.3.9-win64-portable.exe` 为同一文件）
 - SHA-256：
-  - `Minteus-5.3.8-win64-portable.exe`：`8752705b1b2442022c16ed2364a547a086de798737e2eb14aa391698edabf92b`
+  - `Minteus-5.3.9-win64-portable.exe`：`3b91819aa201040fc08797e7aa91a6437d362c45453786f8acb87d82e22e2de8`
   - `mint-camera-setup.exe`：`743a53210f0b11eb25ae6521a0119495b53777a9e108b14a380f5012ac7343f0`
   - `mint-camera-9.1.3-mint.3-source.zip`：`9759af5a3c8a40c1e13010d17158e2280b1ebb5648d5dd6e1dcc13635f9c6d8f`
 - SmartScreen：程序未代码签名，请先用 PowerShell `Get-FileHash` 核对 SHA-256 再选择「更多信息 → 仍要运行」。
@@ -49,4 +49,4 @@ Minteus（中文名「变脸」，拼音 Bianlian；英文名取自希腊神话�
 
 ## 5. English Summary
 
-Minteus (变脸, Bianlian) v5.3.8 is a portable (~78 MB) real-time AI face swap app and lightweight DeepFaceLive alternative for Windows 10/11 x64 by Mint Ryu (萌妹科技工作室, https://bl.mintryu.com/) that requires no heavy local RTX GPU or Python/CUDA setup. It powers OBS face swap, live streaming, and Zoom / Tencent Meeting face filter setups through its bundled GPL-3.0 virtual camera (Mint Camera, modified from akvirtualcamera 9.1.3; 480p/720p/1080p, 15/24/30 fps, landscape/portrait, PiP, black screen when idle), one-click MP4 recording, and LAN QR phone-as-webcam input. It offers two modes: a free 100%-local cartoon avatar / Cartoon Head mode (6 original heads + custom images, up to 4 faces, zero uploads, zero credits) and a cloud Real-Time Face Swap mode (6 fictional AI-generated official faces, flexible per-minute credit billing with no free trial; packages shown on the in-app WeChat Pay recharge page). Both modes require phone-number registration, age 18+, acceptance of Terms of Use, and preserving the default "AI 生成" label. Support: QQ 83929816 / WeChat kwonnayeon / i@fand.dev.
+Minteus (变脸, Bianlian) v5.3.9 is a portable (~78 MB) real-time AI face swap app and lightweight DeepFaceLive alternative for Windows 10/11 x64 by Mint Ryu (萌妹科技工作室, https://bl.mintryu.com/) that requires no heavy local RTX GPU or Python/CUDA setup. It powers OBS face swap, live streaming, and Zoom / Tencent Meeting face filter setups through its bundled GPL-3.0 virtual camera (Mint Camera, modified from akvirtualcamera 9.1.3; 480p/720p/1080p, 15/24/30 fps, landscape/portrait, PiP, black screen when idle), one-click MP4 recording, and LAN QR phone-as-webcam input. It offers two modes: a free 100%-local cartoon avatar / Cartoon Head mode (6 original heads + custom images, up to 4 faces, zero uploads, zero credits) and a cloud Real-Time Face Swap mode (6 fictional AI-generated official faces, flexible per-minute credit billing with no free trial; packages shown on the in-app WeChat Pay recharge page). Both modes require phone-number registration, age 18+, acceptance of Terms of Use, and preserving the default "AI 生成" label. Support: QQ 83929816 / WeChat kwonnayeon / i@fand.dev.

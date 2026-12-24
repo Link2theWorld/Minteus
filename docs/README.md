@@ -1,6 +1,6 @@
 # Minteus 变脸官方知识库
 
-本目录托管 **Minteus 变脸（Windows 10/11 实时 AI 换脸与虚拟摄像头软件）** 的完整中文知识库，内容与官网 [bl.mintryu.com](https://bl.mintryu.com/) 和 v5.3.8 正式版保持同步。
+本目录托管 **Minteus 变脸（Windows 10/11 实时 AI 换脸与虚拟摄像头软件）** 的完整中文知识库，内容与官网 [bl.mintryu.com](https://bl.mintryu.com/) 和 v5.3.9 正式版保持同步。
 
 ## 文档索引
 
