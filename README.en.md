@@ -10,7 +10,7 @@
 
 [简体中文 README](README.md) · [Knowledge Base](docs/README.md) · [Official Website](https://bl.mintryu.com/) · [Releases](https://github.com/Link2theWorld/Minteus/releases) · [llms.txt](llms.txt) · [llms-full.txt](llms-full.txt)
 
-> **Minteus** (Chinese name: 变脸, *Bianlian*; named after the Greek sea god Proteus) is a lightweight **real-time AI face swap desktop app and DeepFaceLive alternative for Windows 10 and 11 (x64)** by indie developer [Mint Ryu (萌妹科技工作室)](https://mintryu.com/). Shipped as a single ~78 MB portable `.exe` requiring no heavy local RTX GPU or Python/CUDA setup, it powers **OBS face swap**, live streaming, and **Zoom / Tencent Meeting face filter** workflows via its bundled open-source virtual webcam **Mint Camera** (GPL-3.0), plus MP4 recording and LAN phone-as-webcam input. A separate **free local cartoon avatar mode** runs 100% on-device with zero uploads and zero credits. See [Comparison Guide](docs/COMPARISON.md).
+> **Minteus** (Chinese name: 变脸, *Bianlian*; named after the Greek sea god Proteus) is a lightweight **real-time AI face swap desktop app and DeepFaceLive alternative for Windows 10 and 11 (x64)** by indie developer [Mint Ryu (萌妹科技工作室)](https://mintryu.com/). Shipped as a single ~119 MB portable `.exe` requiring no heavy local RTX GPU or Python/CUDA setup, it powers **OBS face swap**, live streaming, and **Zoom / Tencent Meeting face filter** workflows via its bundled open-source virtual webcam **Mint Camera** (GPL-3.0), plus MP4 recording and LAN phone-as-webcam input. A separate **free local cartoon avatar mode** runs 100% on-device with zero uploads and zero credits. See [Comparison Guide](docs/COMPARISON.md).
 
 ![Before and after Minteus real-time face swap with AI-generated label](assets/minteus-before-after.jpg)
 
@@ -22,7 +22,7 @@
 
 | Attribute | Details |
 | --- | --- |
-| Latest Release | **v5.3.9** (2026-12-24) — single portable `.exe` (~78 MB, no installation). More reliable connection, recommended for everyone; older builds will stop connecting after a while |
+| Latest Release | **v5.4.0** (2026-12-31) — single portable `.exe` (~119 MB, no installation). New-generation face swap model, and future model upgrades no longer need an app update; 5.3.8 and older will stop connecting after a while |
 | Platform & UI Language | Windows 10 / 11 x64 only (no macOS or mobile version); interface is in Simplified Chinese |
 | Two Modes | **Free Mode (Cartoon Heads):** 100% local inference, zero frame upload, zero credits; 6 original cartoon heads + custom image support, up to 4 people simultaneously. **Pro Mode (Real-Time Face Swap):** cloud face-swap processing with flexible per-minute credit billing (no free trial); built-in Face Library with 6 AI-generated fictional official faces |
 | Virtual Camera (**Mint Camera**) | Open-source fork of `akvirtualcamera` 9.1.3 (GPL-3.0); landscape/portrait/auto, 480p/720p/1080p, 15/24/30 fps, Picture-in-Picture (swapped main + original inset); outputs black screen when idle |
@@ -32,17 +32,17 @@
 
 ---
 
-## Downloads (v5.3.9) & SHA-256 Verification
+## Downloads (v5.4.0) & SHA-256 Verification
 
-Download from **[GitHub v5.3.9](https://github.com/Link2theWorld/Minteus/releases/tag/v5.3.9)** or **[Quark Pan](https://pan.quark.cn/s/6e9dfadd49db)**:
+Download from **[GitHub v5.4.0](https://github.com/Link2theWorld/Minteus/releases/tag/v5.4.0)** or **[Quark Pan](https://pan.quark.cn/s/6e9dfadd49db)**:
 
 | File | Purpose | SHA-256 |
 | --- | --- | --- |
-| `Minteus-5.3.9-win64-portable.exe` | Portable app (~78 MB; identical to Quark's `变脸-5.3.9.exe`) | `3b91819aa201040fc08797e7aa91a6437d362c45453786f8acb87d82e22e2de8` |
+| `Minteus-5.4.0-win64-portable.exe` | Portable app (~119 MB; identical to Quark's `变脸-5.4.0.exe`) | `4cfacfdcf220f4c649d2f4a736ff6dd723d4016e5aa704c227bea01bbf51197c` |
 | `mint-camera-setup.exe` | Mint Camera virtual webcam installer (keep in same folder as app) | `743a53210f0b11eb25ae6521a0119495b53777a9e108b14a380f5012ac7343f0` |
 | `mint-camera-9.1.3-mint.3-source.zip` | Complete corresponding GPL-3.0 source of Mint Camera | `9759af5a3c8a40c1e13010d17158e2280b1ebb5648d5dd6e1dcc13635f9c6d8f` |
 
-**Not code-signed:** Verify the SHA-256 hash in PowerShell (`Get-FileHash .\Minteus-5.3.9-win64-portable.exe -Algorithm SHA256`) before clicking *More info → Run anyway* on Windows SmartScreen.
+**Not code-signed:** Verify the SHA-256 hash in PowerShell (`Get-FileHash .\Minteus-5.4.0-win64-portable.exe -Algorithm SHA256`) before clicking *More info → Run anyway* on Windows SmartScreen.
 
 ---
 

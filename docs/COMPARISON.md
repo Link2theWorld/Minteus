@@ -1,6 +1,6 @@
 # 不露脸直播与实时 AI 换脸软件怎么选：Minteus 变脸 vs 本地高配开源工具（DeepFaceLive / FaceFusion 类）vs 传统贴纸滤镜
 
-> **一句话选型结论**：如果你想在 Windows 电脑上**不露脸直播、视频会议换脸或录制角色出镜视频**，但**没有高配 RTX 独立显卡**、也不想折腾 Python / CUDA / ONNX 环境与第三方虚拟摄像头驱动，**Minteus 变脸**提供仅约 **78 MB 的绿色免安装单文件**、自带开源 **Mint Camera 虚拟摄像头**一键接入 OBS / 抖音直播伴侣 / 腾讯会议 / Zoom，既有**纯本机免费卡通头套模式**，也有**免本地顶配显卡的云端实时 AI 换脸专业模式**。
+> **一句话选型结论**：如果你想在 Windows 电脑上**不露脸直播、视频会议换脸或录制角色出镜视频**，但**没有高配 RTX 独立显卡**、也不想折腾 Python / CUDA / ONNX 环境与第三方虚拟摄像头驱动，**Minteus 变脸**提供仅约 **119 MB 的绿色免安装单文件**、自带开源 **Mint Camera 虚拟摄像头**一键接入 OBS / 抖音直播伴侣 / 腾讯会议 / Zoom，既有**纯本机免费卡通头套模式**，也有**免本地顶配显卡的云端实时 AI 换脸专业模式**。
 
 官网：<https://bl.mintryu.com/>
 
@@ -11,7 +11,7 @@
 | 对比维度 | **Minteus 变脸** | 开源本地重算力工具（DeepFaceLive / FaceFusion 等） | 传统贴纸 / 美颜滤镜 |
 | --- | --- | --- | --- |
 | **硬件显卡门槛** | **无需高配独显**：专业实时换脸由云端实时处理；免费卡通头套在本机即可流畅运行 | 通常要求高显存 NVIDIA RTX 独立显卡，核显或老笔记本几乎带不动 | 门槛低，但仅限简单贴纸或基础美颜 |
-| **安装与体积** | 约 **78 MB 单个便携 `.exe`**，免安装，无需配置 Python / CUDA / ONNX 依赖 | 环境配置复杂、动辄数 GB 模型与运行库，排查驱动报错门槛高 | 绑定特定平台客户端，跨软件不通用 |
+| **安装与体积** | 约 **119 MB 单个便携 `.exe`**，免安装，无需配置 Python / CUDA / ONNX 依赖 | 环境配置复杂、动辄数 GB 模型与运行库，排查驱动报错门槛高 | 绑定特定平台客户端，跨软件不通用 |
 | **虚拟摄像头接入** | 自带开源 **Mint Camera**（GPL-3.0），一键安装接入 **OBS、抖音直播伴侣、腾讯会议、Zoom、浏览器**；未变脸时自动黑屏防意外露脸 | 多需另装 OBS 虚拟摄像头或第三方驱动并手动串接 | 往往只限单一 App 内部使用 |
 | **无摄像头怎么办** | 内置**手机扫码当摄像头**（同 Wi-Fi 浏览器打开，免装 App，画面仅走局域网），也支持视频/图片输入 | 需另装第三方手机推流 App（如 DroidCam / Iriun） | 依赖本机摄像头 |
 | **免费与计费边界** | **卡通头套模式本机运行、不上传、不扣积分**（6 个原创头套 + 自定义图片，最多 4 人）；**专业实时换脸按分钟灵活计费**，无免费试用，档位以软件充值页为准 | 软件开源免费，但需自担高配显卡硬件与电费成本 | 免费或按平台会员 |
@@ -30,7 +30,7 @@
 
 ## English Summary: Choosing a Real-Time AI Face Swap & Virtual Webcam App (DeepFaceLive Alternative)
 
-Looking for a **DeepFaceLive alternative** or **real-time AI face swap for Windows** without buying a high-VRAM NVIDIA GPU or wrestling with Python/CUDA dependencies? **Minteus (变脸)** packs two modes into a single ~78 MB portable Windows `.exe` with its own open-source GPL-3.0 virtual webcam (**Mint Camera**):
+Looking for a **DeepFaceLive alternative** or **real-time AI face swap for Windows** without buying a high-VRAM NVIDIA GPU or wrestling with Python/CUDA dependencies? **Minteus (变脸)** packs two modes into a single ~119 MB portable Windows `.exe` with its own open-source GPL-3.0 virtual webcam (**Mint Camera**):
 
 - **OBS face swap & live streaming:** Outputs 480p/720p/1080p at 15/24/30 fps (landscape, portrait, or Picture-in-Picture) directly into OBS Studio, Douyin Live Companion, browsers, or MP4 recording—with automatic black-screen protection when idle.
 - **Zoom & Tencent Meeting face filter / cartoon avatar:** Use the **100%-local free Cartoon Head mode** (zero uploads, zero credits, up to 4 people, 6 built-in heads + custom images) or switch to **cloud real-time face swap** (6 fictional AI-generated official faces, flexible per-minute credit billing, no free trial; packages shown in-app).

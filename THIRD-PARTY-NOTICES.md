@@ -8,14 +8,14 @@ Minteus itself is proprietary software; see [LICENSE](LICENSE). The third-party 
 
 | 组件 | 版本 | 许可 | 用途 |
 |---|---|---|---|
-| [Electron](https://github.com/electron/electron) | 33.4.11 | MIT | 桌面程序外壳。Chromium 及其依赖的许可全文随程序附带（程序文件夹里的 `LICENSE.electron.txt` 和 `LICENSES.chromium.html`） |
+| [Electron](https://github.com/electron/electron) | 45.8.3 | MIT | 桌面程序外壳。Chromium 及其依赖的许可全文随程序附带（程序文件夹里的 `LICENSE.electron.txt` 和 `LICENSES.chromium.html`） |
 | [Mint Camera](https://github.com/webcamoid/akvirtualcamera)（akvirtualcamera 9.1.3 修改版） | 9.1.3-mint.3 | GPL-3.0-or-later | 虚拟摄像头组件 `mint-camera-setup.exe`。Copyright (C) Gonzalo Exequiel Pedone。改动说明见安装目录的 `NOTICE.txt`，完整对应源代码 `mint-camera-9.1.3-mint.3-source.zip` 随每个发行版本发布 |
 | [MediaPipe Tasks Vision](https://github.com/google-ai-edge/mediapipe) | 1.1.1 | Apache-2.0 | 免费模式的人脸检测和人脸关键点（含 `face_landmarker.task`、`face_detector.tflite` 模型和 wasm 运行库） |
 | [React](https://github.com/facebook/react) | 18.3.1 | MIT | 界面 |
 | [Express](https://github.com/expressjs/express) | 4.22.3 | MIT | 只给本程序窗口用的本机后端 |
 | [node-qrcode](https://github.com/soldair/node-qrcode) | 1.5.4 | MIT | 手机当摄像头的配对二维码 |
 | [selfsigned](https://github.com/jfromaniello/selfsigned) | 5.5.0 | MIT | 手机当摄像头的局域网 HTTPS 证书 |
-| 云端换脸服务 Web SDK | 1.1.5 | MIT | 实时换脸的连接和画面传输；它再用到下表里的 Agora、TRTC、火山引擎 RTC 和腾讯云 COS 的 Web SDK |
+| 云端换脸服务 Web SDK | 2.2.2 | MIT | 实时换脸的连接和画面传输；它再用到下表里的 Agora、TRTC、火山引擎 RTC 和腾讯云 COS 的 Web SDK |
 
 ## 全部打包进程序的 npm 依赖 · All bundled npm packages
 
@@ -190,7 +190,7 @@ Minteus itself is proprietary software; see [LICENSE](LICENSE). The third-party 
 | [y18n](git@github.com:yargs/y18n) | 4.0.3 | ISC |
 | [yargs](https://github.com/yargs/yargs) | 15.4.1 | MIT |
 | [yargs-parser](https://github.com/yargs/yargs-parser) | 18.1.3 | ISC |
-| 云端换脸服务 Web SDK | 1.1.5 | MIT |
+| 云端换脸服务 Web SDK | 2.2.2 | MIT |
 
 `agora-extension-beauty-effect` 的 `package.json` 没有声明许可，按其发布方 Agora 的条款使用。
 
